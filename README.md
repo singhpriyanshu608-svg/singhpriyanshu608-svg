@@ -1,16 +1,23 @@
-## Hi there 👋
+👋 Hi, I'm Priyanshu
 
-<!--
-**singhpriyanshu608-svg/singhpriyanshu608-svg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ 🚀 About Me
+- 🌱 Learning Web Development, AI & ML
+- 💻 Interested in Frontend Development
+- 🎯 Goal: Become a strong developer
+- 🧠 Love debating and technology
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌐 Socials
+- LinkedIn: https://www.linkedin.com/in/priyanshu-singhdtu/
+- Twitter: @Priyanshu217817
+
+---
+
+ 💻 Tech Stack
+HTML | CSS | JavaScript | React | C
+
+---
+
+📊 GitHub Stats
+Coming soon...
